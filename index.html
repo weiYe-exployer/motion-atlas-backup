@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Motion Atlas Backup · 个人加密备份</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6ef;color:#1a342d;font:17px/1.82 system-ui,sans-serif}main{width:min(90%,700px);margin:5vh auto;padding-bottom:3rem}header,footer{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:15px}header{padding-bottom:1.2rem;border-bottom:1px solid #bccac2}footer{border-top:1px solid #bccac2;padding-top:1.4rem;margin-top:3rem}header b:before{content:'';display:inline-block;width:.87em;height:.87em;border-radius:45% 45% 50% 8%;background:#107261;margin-right:9px}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.22;letter-spacing:-.03em;margin:3rem 0 1rem}h2{font-size:1.22rem;margin:2.1rem 0 .35rem}p{margin:.5rem 0}a{color:#096653;text-underline-offset:4px}code{background:#e3ede6;padding:.1rem .33rem;border-radius:5px}small{color:#4e655c}
+</style>
+<main><header><b>Motion Atlas Backup</b><a href="./privacy.html">隐私政策</a></header>
+<h1>Motion Atlas Backup</h1>
+<p>这是维护者自用的桌面备份工具。它把选定的项目文件和服务配置加密后保存到维护者自己的 Google 云端硬盘，以便在设备故障或误删文件后恢复。</p>
+<h2>它如何使用 Google 云端硬盘？</h2>
+<p>维护者在自己的电脑上通过 Google 授权。工具只请求 <code>drive.file</code> 权限，用于创建和更新备份、核对文件完整性、读回历史版本，以及按保留规则清理过期数据。</p>
+<h2>备份如何恢复？</h2>
+<p>备份程序从云端读回加密数据，在受信设备上使用单独保管的密钥解密，并在隔离目录中验证恢复结果。</p>
+<h2>使用范围</h2>
+<p>该工具仅供维护者个人使用。本站只提供公开说明，没有登录、上传或下载备份的入口。访问本站无需授权 Google 账号。</p><footer><a href="https://github.com/weiYe-exployer">维护者 @weiYe-exployer</a><a href="./privacy.html">隐私政策</a></footer></main></html>
